@@ -1,0 +1,36 @@
+[
+    {
+        "webSourceBaseUrl":"http://m.iptv807.com",
+        "webSourceSiteName":"直播1",
+        "httpUserAgent":"",
+        "serialNumber":1,
+        "version":20210916,
+        "allGeted":false,
+        "chartsetName":"",
+        "ruleChannelList":"data-role.listview.0@tag.li",
+        "channelUrlPrefix":"http://m.iptv807.com",
+        "ruleChannelUrl":"tag.a.0@href",
+        "ruleChannelName":"tag.a.0@text",
+        "ruleChildList":"data-role.listview.0@tag.li",
+        "ruleChildUrlPrefix":"http://m.iptv807.com",
+        "ruleChildUrl":"tag.a.0@href",
+        "ruleChildName":"tag.a.0@text"
+    },
+    {
+        "webSourceBaseUrl":"http://m.haoqu99.com/1/",
+        "webSourceSiteName":"直播2",
+        "httpUserAgent":"",
+        "serialNumber":2,
+        "version":20210916,
+        "allGeted":false,
+        "chartsetName":"gb2312",
+        "ruleChannelList":"class.J-tabset.0@tag.li",
+        "channelUrlPrefix":"http://m.haoqu99.com",
+        "ruleChannelUrl":"tag.a.0@href",
+        "ruleChannelName":"tag.a.0@text",
+        "ruleChildList":"class.xhbox zblist.0@tag.li",
+        "ruleChildUrlPrefix":"http://m.haoqu99.com",
+        "ruleChildUrl":"tag.a.0@href",
+        "ruleChildName":"tag.a.0@text"
+    }
+]

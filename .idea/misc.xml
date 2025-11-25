@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="..\:/AS/work/Whaledemo/app/src/main/res/drawable-v24/bg_episode_frame_nor.xml" value="0.26564102564102565" />
+        <entry key="..\:/AS/work/Whaledemo/app/src/main/res/drawable-v24/bg_episode_frame_nor_player.xml" value="0.26979166666666665" />
+        <entry key="..\:/AS/work/Whaledemo/app/src/main/res/drawable-v24/shape_label_bg.xml" value="0.26979166666666665" />
+        <entry key="..\:/AS/work/Whaledemo/app/src/main/res/drawable-v24/shape_search_box.xml" value="0.26979166666666665" />
+        <entry key="..\:/AS/work/Whaledemo/app/src/main/res/drawable/bg_marquee.xml" value="0.2074074074074074" />
+        <entry key="..\:/AS/work/Whaledemo/app/src/main/res/drawable/ic_home_mark_2.xml" value="0.2074074074074074" />
+        <entry key="..\:/AS/work/Whaledemo/app/src/main/res/drawable/ic_home_mark_7.xml" value="0.26979166666666665" />
+        <entry key="..\:/AS/work/Whaledemo/app/src/main/res/drawable/ic_marquee.xml" value="0.2074074074074074" />
+        <entry key="..\:/AS/work/Whaledemo/app/src/main/res/layout/activity_detail.xml" value="0.4" />
+        <entry key="..\:/AS/work/Whaledemo/app/src/main/res/layout/activity_detail2.xml" value="0.19114583333333332" />
+        <entry key="..\:/AS/work/Whaledemo/app/src/main/res/layout/activity_dygangactivity.xml" value="0.10185185185185185" />
+        <entry key="..\:/AS/work/Whaledemo/app/src/main/res/layout/activity_ksyplayer.xml" value="0.1" />
+        <entry key="..\:/AS/work/Whaledemo/app/src/main/res/layout/activity_main.xml" value="0.1" />
+        <entry key="..\:/AS/work/Whaledemo/app/src/main/res/layout/activity_main2.xml" value="0.1" />
+        <entry key="..\:/AS/work/Whaledemo/app/src/main/res/layout/adapter_home_content.xml" value="0.144" />
+        <entry key="..\:/AS/work/Whaledemo/app/src/main/res/layout/cust_dialog.xml" value="0.1" />
+        <entry key="..\:/AS/work/Whaledemo/app/src/main/res/layout/fragment_category.xml" value="0.1" />
+        <entry key="..\:/AS/work/Whaledemo/app/src/main/res/layout/fragment_index.xml" value="0.19114583333333332" />
+        <entry key="..\:/AS/work/Whaledemo/app/src/main/res/layout/item_db_home_movie.xml" value="0.10400000000000001" />
+        <entry key="..\:/AS/work/Whaledemo/app/src/main/res/layout/item_episode_player.xml" value="0.46709916589434664" />
+        <entry key="..\:/AS/work/Whaledemo/app/src/main/res/layout/item_index_list.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/Whaledemo/app/src/main/res/layout/item_index_list_marquee.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/Whaledemo/app/src/main/res/layout/item_video_list.xml" value="0.264" />
+        <entry key="..\:/AS/work/Whaledemo/app/src/main/res/layout/list_item_layout.xml" value="0.136" />
+      </map>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_11" default="true" project-jdk-name="Android Studio default JDK" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+</project>

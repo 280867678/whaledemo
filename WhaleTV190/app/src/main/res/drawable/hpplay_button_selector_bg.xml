@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset xmlns:android="http://schemas.android.com/apk/res/android" android:insetLeft="1px" android:insetRight="1px">
+    <selector>
+        <item>
+            <shape>
+                <gradient android:startColor="#6e6e6e" android:endColor="#6e6e6e" android:angle="270"/>
+                <corners android:radius="2dp" android:topLeftRadius="5dp" android:topRightRadius="5dp" android:bottomLeftRadius="5dp" android:bottomRightRadius="5dp"/>
+                <stroke android:width="0dp" android:color="#6e6e6e"/>
+            </shape>
+        </item>
+    </selector>
+</inset>

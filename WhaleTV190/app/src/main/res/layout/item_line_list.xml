@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:orientation="horizontal" android:paddingLeft="20dp" android:paddingRight="20dp" android:layout_width="match_parent" android:layout_height="47dp">
+        <ImageView android:layout_gravity="center_vertical" android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_play_circle"/>
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="0dp" android:layout_height="match_parent" android:layout_marginLeft="12dp" android:layout_weight="1">
+            <TextView android:textSize="15sp" android:textColor="@color/text_black" android:ellipsize="end" android:gravity="center_vertical" android:id="@+id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="这里是标题" android:maxLines="1"/>
+            <TextView android:textSize="9sp" android:textColor="@color/color_bd_bd_bd" android:ellipsize="end" android:gravity="center_vertical" android:id="@+id/tv_url" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="http://www.baidu.com" android:maxLines="1"/>
+        </LinearLayout>
+        <TextView android:textSize="20sp" android:textColor="@color/colorPrimary" android:ellipsize="end" android:gravity="center_vertical" android:id="@+id/tv_check" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="√" android:maxLines="1"/>
+    </LinearLayout>
+    <View android:id="@+id/view_line" android:background="@color/line_color" android:layout_width="match_parent" android:layout_height="0.8dp"/>
+</LinearLayout>

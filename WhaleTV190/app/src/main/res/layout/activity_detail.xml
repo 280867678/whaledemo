@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.design.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:id="@+id/frameLayout" android:background="@color/background" android:fitsSystemWindows="true" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="match_parent">
+    <android.support.design.widget.AppBarLayout android:id="@+id/app_bar" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="250dp">
+        <android.support.design.widget.CollapsingToolbarLayout android:id="@+id/collapsing_toolbar" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent" app:contentScrim="@color/colorPrimary" app:layout_scrollFlags="0x3" app:titleEnabled="false">
+            <ImageView android:id="@+id/iv_cover_bg" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@mipmap/bg_place_holder_vertical" android:scaleType="centerCrop" app:layout_collapseMode="2" app:layout_collapseParallaxMultiplier="0.5"/>
+            <RelativeLayout android:paddingLeft="15dp" android:paddingRight="15dp" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="190dp" android:layout_marginTop="75dp">
+                <ImageView android:id="@+id/iv_poster" android:background="@drawable/bg_poster_frame" android:padding="1.5dp" android:layout_width="117dp" android:layout_height="158dp" android:src="@mipmap/bg_place_holder_vertical" android:scaleType="centerCrop"/>
+                <TextView android:textSize="20sp" android:textColor="@color/white" android:ellipsize="end" android:id="@+id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="14dp" android:text="" android:maxLines="1" android:layout_toRightOf="@+id/iv_poster"/>
+                <LinearLayout android:orientation="vertical" android:id="@+id/llyt_tvs" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:layout_toRightOf="@+id/iv_poster" android:layout_below="@+id/tv_title" android:layout_alignLeft="@+id/tv_title">
+                    <TextView android:textSize="13sp" android:textColor="@color/white" android:ellipsize="end" android:id="@+id/tv_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:maxLines="1"/>
+                    <TextView android:textSize="13sp" android:textColor="@color/white" android:ellipsize="end" android:id="@+id/tv_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:maxLines="1"/>
+                    <TextView android:textSize="13sp" android:textColor="@color/white" android:ellipsize="end" android:id="@+id/tv_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:maxLines="1"/>
+                    <TextView android:textSize="13sp" android:textColor="@color/white" android:ellipsize="end" android:id="@+id/tv_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:maxLines="1"/>
+                    <TextView android:textSize="13sp" android:textColor="@color/white" android:ellipsize="end" android:id="@+id/tv_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:maxLines="1"/>
+                </LinearLayout>
+            </RelativeLayout>
+            <android.support.v7.widget.Toolbar android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="56dp" app:layout_collapseMode="1" app:title="@string/app_name"/>
+        </android.support.design.widget.CollapsingToolbarLayout>
+    </android.support.design.widget.AppBarLayout>
+    <android.support.v4.widget.NestedScrollView android:id="@+id/scroll" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <FrameLayout android:id="@+id/flyt_banner" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <LinearLayout android:orientation="vertical" android:paddingLeft="10dp" android:paddingTop="3dp" android:paddingRight="10dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:paddingTop="5dp" android:paddingBottom="5dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:id="@+id/iv_icon" android:background="@color/colorPrimary" android:layout_width="3dp" android:layout_height="match_parent" android:layout_marginTop="3dp" android:layout_marginBottom="3dp"/>
+                    <TextView android:textSize="15sp" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10dp" android:text="介绍:"/>
+                </LinearLayout>
+                <me.tvspark.utils.wrapper.ExpandableTextView android:orientation="vertical" android:id="@+id/expand_text_view" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" app:animAlphaStart="1" app:maxCollapsedLines="2">
+                    <TextView android:textSize="14sp" android:id="@+id/expandable_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:minLines="2" android:lineSpacingMultiplier="1.2"/>
+                    <TextView android:textSize="12sp" android:textColor="@color/green" android:gravity="right" android:id="@+id/expand_collapse" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </me.tvspark.utils.wrapper.ExpandableTextView>
+                <TextView android:textSize="14sp" android:id="@+id/tv_no_desc" android:paddingBottom="8dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="暂无简介"/>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:paddingLeft="10dp" android:paddingRight="10dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:layout_gravity="bottom" android:orientation="horizontal" android:paddingTop="5dp" android:paddingBottom="5dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:background="@color/colorPrimary" android:layout_width="3dp" android:layout_height="match_parent" android:layout_marginTop="3dp" android:layout_marginBottom="3dp"/>
+                    <TextView android:textSize="15sp" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10dp" android:text="模式:"/>
+                </LinearLayout>
+                <TextView android:textColor="@color/darkolivegreen" android:gravity="center_vertical" android:id="@+id/tv_play_type" android:paddingLeft="5dp" android:layout_width="wrap_content" android:layout_height="30dp" android:layout_marginLeft="10dp" android:text="极速播放器" android:drawableRight="@drawable/ic_arrow_drop_down" android:drawablePadding="2dp"/>
+                <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@+id/llyt_play_type_info" android:paddingLeft="5dp" android:paddingRight="5dp" android:layout_width="wrap_content" android:layout_height="match_parent">
+                    <TextView android:textSize="9sp" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="说明"/>
+                    <ImageView android:background="@drawable/ic_airplay_info" android:layout_width="9dp" android:layout_height="9dp" android:layout_marginLeft="3dp"/>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="5dp" android:layout_marginTop="6dp" android:layout_marginRight="10dp">
+                <ImageView android:background="@drawable/ic_airplay_info" android:layout_width="9dp" android:layout_height="9dp" android:layout_marginLeft="3dp"/>
+                <TextView android:textSize="11sp" android:textColor="@color/text_gray" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6dp" android:text="@string/long_click_episode" android:maxLines="1"/>
+                <TextView android:textSize="11dp" android:textColor="@color/text_black" android:ellipsize="start" android:gravity="right" android:layout_gravity="center_vertical" android:id="@+id/tv_last_episode" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="10dp" android:text="上次看到：无" android:singleLine="true" android:layout_weight="1"/>
+            </LinearLayout>
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@+id/llyt_sequence" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10dp" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+                    <ImageView android:background="@drawable/ic_sequence" android:layout_width="15dp" android:layout_height="13dp" android:layout_marginTop="1dp"/>
+                    <TextView android:id="@+id/tv_sequence" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3dp" android:text="倒序"/>
+                </LinearLayout>
+                <android.support.v7.widget.RecyclerView android:id="@+id/rv_chanel" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_toLeftOf="@+id/llyt_sequence" android:layout_alignParentLeft="true"/>
+            </RelativeLayout>
+            <View android:background="#e5e5e5" android:layout_width="match_parent" android:layout_height="1dp"/>
+            <View android:background="#f6f6f6" android:layout_width="match_parent" android:layout_height="4dp" android:layout_marginBottom="7dp"/>
+            <android.support.v7.widget.RecyclerView android:id="@+id/rv_episode" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </android.support.v4.widget.NestedScrollView>
+    <com.getbase.floatingactionbutton.FloatingActionsMenu android:layout_gravity="end|bottom" android:id="@+id/fab_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/fab_margin" app:fab_addButtonColorNormal="@color/darkolivegreen" app:fab_addButtonColorPressed="@color/darkolivegreen" app:fab_addButtonPlusIconColor="@color/white" app:fab_labelStyle="@style/menu_labels_style">
+        <com.getbase.floatingactionbutton.FloatingActionButton android:id="@+id/fab_douban" android:layout_width="wrap_content" android:layout_height="wrap_content" app:fab_colorNormal="@color/white" app:fab_colorPressed="@color/white" app:fab_icon="@drawable/ic_fab_douban" app:fab_title="豆瓣查"/>
+        <com.getbase.floatingactionbutton.FloatingActionButton android:id="@+id/fab_down" android:layout_width="wrap_content" android:layout_height="wrap_content" app:fab_colorNormal="@color/white" app:fab_colorPressed="@color/white" app:fab_icon="@drawable/ic_fab_download" app:fab_title="下资源"/>
+        <com.getbase.floatingactionbutton.FloatingActionButton android:id="@+id/fab_search" android:layout_width="wrap_content" android:layout_height="wrap_content" app:fab_colorNormal="@color/white" app:fab_colorPressed="@color/white" app:fab_icon="@drawable/ic_fab_search" app:fab_title="换源搜"/>
+    </com.getbase.floatingactionbutton.FloatingActionsMenu>
+</android.support.design.widget.CoordinatorLayout>

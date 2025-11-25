@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:background="@color/color_white" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:orientation="vertical" android:background="@color/color_white" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include android:layout_width="match_parent" android:layout_height="50dp" layout="@layout/view_title"/>
+        <View android:background="@color/gray_b8" android:layout_width="match_parent" android:layout_height="1px" android:layout_marginTop="5dp" android:layout_marginBottom="5dp"/>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="50dp">
+            <EditText android:textColor="@color/text_content_color" android:textColorHint="@color/text_hint_color" android:id="@+id/edttext_detect_url" android:background="@drawable/input_box_bg" android:paddingLeft="5dp" android:paddingTop="10dp" android:paddingRight="5dp" android:paddingBottom="10dp" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="15dp" android:hint="请输入待探测的网址" android:layout_weight="1"/>
+        </LinearLayout>
+        <View android:background="@color/gray_b8" android:layout_width="match_parent" android:layout_height="1px" android:layout_marginTop="5dp" android:layout_marginBottom="5dp"/>
+        <TextView android:textSize="@dimen/title_text_size" android:textColor="@color/text_title_color" android:id="@+id/label" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/common_margin_left_right" android:layout_marginTop="5dp" android:layout_marginBottom="5dp" android:text="探测过程："/>
+        <TextView android:textSize="@dimen/content_text_size" android:textColor="@color/text_content_color" android:id="@+id/detect_progress_showing" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="0dp" android:layout_marginLeft="@dimen/common_margin_left_right" android:layout_marginRight="@dimen/common_margin_left_right" android:layout_weight="1"/>
+    </LinearLayout>
+    <me.tvspark.detector.view.LoadingView android:id="@+id/detect_loading_view" android:background="@color/transparent_black_bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent"/>
+</FrameLayout>

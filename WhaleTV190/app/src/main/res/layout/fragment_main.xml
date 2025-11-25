@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.design.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:background="@color/background" android:layout_width="match_parent" android:layout_height="match_parent">
+    <android.support.design.widget.AppBarLayout android:theme="@style/AppTheme.AppBarOverlay" android:id="@+id/app_bar" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <android.support.v7.widget.Toolbar android:id="@+id/toolbar" android:background="?attr/colorPrimary" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" android:weightSum="1" app:popupTheme="@style/AppTheme.PopupOverlay">
+            <RelativeLayout android:id="@+id/rlyt_line" android:layout_width="wrap_content" android:layout_height="match_parent">
+                <TextView android:textSize="19.5sp" android:textColor="@color/white" android:id="@+id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="鲸看看" android:layout_centerVertical="true"/>
+                <TextView android:textSize="11sp" android:textColor="@color/white" android:id="@+id/tv_line" android:paddingBottom="2dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5dp" android:text="点我选择线路！！" android:layout_toRightOf="@+id/tv_name" android:layout_alignBottom="@+id/tv_name"/>
+                <ImageView android:layout_width="20dp" android:layout_height="20dp" android:layout_marginBottom="-1dp" android:layout_toRightOf="@+id/tv_line" android:layout_alignBottom="@+id/tv_line" app:srcCompat="@drawable/ic_line_more"/>
+            </RelativeLayout>
+        </android.support.v7.widget.Toolbar>
+        <android.support.design.widget.TabLayout android:id="@+id/tablayout" android:background="@color/background" android:layout_width="match_parent" android:layout_height="35dp" app:tabIndicatorColor="@color/colorPrimary" app:tabSelectedTextColor="@color/colorPrimary" app:tabTextAppearance="@style/TabLayoutTextStyle" app:tabTextColor="@color/text_gray"/>
+    </android.support.design.widget.AppBarLayout>
+    <android.support.v4.view.ViewPager android:id="@+id/viewpager" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior"/>
+</android.support.design.widget.CoordinatorLayout>

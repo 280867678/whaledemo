@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="210mm">
+
+    <ImageView
+        android:id="@+id/iv_img"
+        android:layout_width="110mm"
+        android:layout_height="160mm"
+        android:layout_gravity="center_horizontal"
+        android:scaleType="centerCrop" />
+
+    <TextView
+        android:id="@+id/tv_label"
+        android:layout_width="110mm"
+        android:layout_height="30mm"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="130mm"
+        android:background="@drawable/shape_label_bg"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:singleLine="true"
+        android:textColor="@color/white"
+        android:textSize="14mm" />
+
+    <TextView
+        android:id="@+id/tv_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="16mm"
+        android:ellipsize="middle"
+        android:gravity="center_vertical"
+        android:paddingStart="2mm"
+        android:paddingEnd="2mm"
+        android:singleLine="true"
+        android:textColor="@color/color_33"
+        android:textSize="16mm"
+        android:textStyle="bold" />
+</FrameLayout>

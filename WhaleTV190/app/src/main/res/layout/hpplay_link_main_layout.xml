@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="match_parent">
+    <View android:id="@+id/hpplay_back_view" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="match_parent"/>
+    <RelativeLayout android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="@dimen/layout_title_height_400dp" android:layout_alignParentBottom="true">
+        <LinearLayout android:orientation="vertical" android:id="@+id/hpplay_positivebutton" android:background="@drawable/hpplay_custom_dialog_button_bg" android:layout_width="match_parent" android:layout_height="@dimen/layout_title_height_57dp" android:layout_marginTop="@dimen/layout_title_height_5dp" android:layout_marginBottom="@dimen/layout_title_height_5dp" android:layout_alignParentBottom="true">
+            <TextView android:textSize="@dimen/activity_title_size_20sp" android:textColor="#0076ff" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/layout_title_height_10dp" android:text="@string/hpplay_button_cal"/>
+            <TextView android:textSize="@dimen/activity_title_size_12sp" android:textColor="#878787" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/layout_title_height_1dp" android:text="@string/down_seccuse_happly_tv"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/content_layout" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_above="@+id/hpplay_positivebutton">
+            <RelativeLayout android:background="@drawable/hpplay_custom_dialog_bg" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:id="@+id/hpplay_window_device_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:orientation="horizontal" android:id="@+id/hpplay_window_title_layout" android:layout_width="match_parent" android:layout_height="@dimen/layout_title_height_50dp">
+                        <RelativeLayout android:id="@+id/hpplay_video_layout" android:background="@android:color/transparent" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+                            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                                    <ImageView android:id="@+id/hpplay_video_img" android:layout_width="@dimen/activity_vertical_margin_22dp" android:layout_height="@dimen/activity_vertical_margin_22dp" android:src="@drawable/hpplay_video_selector"/>
+                                    <TextView android:textSize="@dimen/activity_title_size_15sp" android:gravity="center_horizontal" android:id="@+id/hpplay_video_tx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hpplay_video_push_title"/>
+                                </LinearLayout>
+                                <TextView android:textSize="@dimen/activity_title_size_10sp" android:textColor="@color/aplha_back_50" android:gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hpplay_video_push"/>
+                            </LinearLayout>
+                        </RelativeLayout>
+                        <RelativeLayout android:id="@+id/hpplay_mirror_layout" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+                            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                                    <ImageView android:id="@+id/hpplay_mirror_img" android:layout_width="@dimen/activity_vertical_margin_22dp" android:layout_height="@dimen/activity_vertical_margin_22dp" android:src="@drawable/hpplay_mirr_selector"/>
+                                    <TextView android:textSize="@dimen/activity_title_size_15sp" android:gravity="center_horizontal" android:id="@+id/hpplay_mirror_tx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hpplay_mirror_push_title"/>
+                                </LinearLayout>
+                                <TextView android:textSize="@dimen/activity_title_size_10sp" android:textColor="@color/aplha_back_50" android:gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hpplay_mirror_push"/>
+                            </LinearLayout>
+                            <View android:background="#cdced2" android:layout_width="@dimen/layout_title_height_1dp" android:layout_height="match_parent"/>
+                        </RelativeLayout>
+                    </LinearLayout>
+                    <View android:id="@+id/hpplay_window_title_line" android:background="#cdced2" android:layout_width="match_parent" android:layout_height="@dimen/layout_title_height_1dp"/>
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/layout_title_height_36dp">
+                        <TextView android:textSize="@dimen/activity_title_size_13sp" android:textColor="#505050" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/device_choose_title" android:layout_centerInParent="true"/>
+                        <View android:background="#cdced2" android:layout_width="match_parent" android:layout_height="@dimen/layout_title_height_1dp" android:layout_alignParentBottom="true"/>
+                    </RelativeLayout>
+                    <com.hpplay.link.HpplayWrapContentHeightViewPager android:id="@+id/hpplay_listview_viewpager" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true"/>
+                    <LinearLayout android:orientation="horizontal" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+                        <ListView android:id="@+id/hpplay_listview" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:divider="@null"/>
+                    </LinearLayout>
+                </LinearLayout>
+                <RelativeLayout android:orientation="vertical" android:id="@+id/seaching_device_layout" android:layout_width="match_parent" android:layout_height="@dimen/layout_title_height_200dp" android:layout_centerHorizontal="true">
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/layout_title_height_46dp">
+                        <TextView android:textSize="@dimen/activity_title_size_16sp" android:textColor="@android:color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/happly_title" android:layout_centerInParent="true"/>
+                        <View android:background="#cdced2" android:layout_width="match_parent" android:layout_height="@dimen/layout_title_height_1dp" android:layout_alignParentBottom="true"/>
+                    </RelativeLayout>
+                    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@+id/seacher_device_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                        <ProgressBar android:id="@+id/processbar_discovery_device" android:layout_width="wrap_content" android:layout_height="wrap_content" android:indeterminateOnly="true" android:indeterminateDrawable="@drawable/hpplay_progressbg" android:indeterminateBehavior="repeat"/>
+                        <TextView android:textSize="@dimen/activity_title_size_16sp" android:textColor="@color/aplha_back_50" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/search_device_happly_tv"/>
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@+id/not_seach_device_layout" android:visibility="gone" android:layout_width="@dimen/layout_title_height_225dp" android:layout_height="wrap_content" android:layout_marginTop="@dimen/layout_title_height" android:layout_centerHorizontal="true">
+                        <TextView android:textSize="@dimen/activity_title_size_15sp" android:textColor="@android:color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/device_choose_dialog"/>
+                        <TextView android:textSize="@dimen/activity_title_size_14sp" android:textColor="@color/aplha_back_50" android:gravity="center" android:id="@+id/not_seach_device_tx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/layout_title_height_10dp" android:text="@string/device_choose_dwon"/>
+                        <Button android:textSize="@dimen/activity_title_size_14sp" android:textColor="@android:color/white" android:id="@+id/hpplay_push_cusre_bt" android:background="@drawable/hpplay_cusre_button_selector" android:layout_width="@dimen/layout_title_height_112dp" android:layout_height="@dimen/layout_title_height_36dp" android:layout_marginTop="@dimen/activity_vertical_margin_20dp" android:text="@string/downing_happly_tv"/>
+                    </LinearLayout>
+                </RelativeLayout>
+            </RelativeLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

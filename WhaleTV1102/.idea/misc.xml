@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/background_circle.xml" value="0.26979166666666665" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/bg_change_play_typy.xml" value="0.14583333333333334" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/bg_del_line_circle.xml" value="0.20092592592592592" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/bg_detail_tag_corner_4_2.xml" value="0.14583333333333334" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/bg_empty_circle.xml" value="0.20555555555555555" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/bg_empty_circle_color.xml" value="0.20555555555555555" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/bg_episode_frame_nor.xml" value="0.265625" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/bg_episode_frame_nor_player.xml" value="0.265625" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/bg_episode_frame_sel.xml" value="0.265625" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/bg_episode_frame_sel_player.xml" value="0.265625" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/bg_index_cast_frame.xml" value="0.15925925925925927" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/bg_index_top_bar.xml" value="0.15925925925925927" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/bg_index_top_frame.xml" value="0.15925925925925927" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/bg_marquee.xml" value="0.20555555555555555" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/bg_poster_frame.xml" value="0.14583333333333334" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/fab_label_background.xml" value="0.14583333333333334" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_airplay.xml" value="0.26979166666666665" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_arrow_drop_down.xml" value="0.14583333333333334" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_category_vertical_green.xml" value="0.14583333333333334" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_check.xml" value="0.20092592592592592" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_copy.xml" value="0.26979166666666665" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_detail_sort.xml" value="0.14583333333333334" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_fab_cast.xml" value="0.14583333333333334" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_fab_download.xml" value="0.14583333333333334" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_fab_search.xml" value="0.14583333333333334" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_home_mark_2.xml" value="0.20555555555555555" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_home_mark_4.xml" value="0.20555555555555555" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_home_mark_7.xml" value="0.20555555555555555" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_home_mark_8.xml" value="0.20555555555555555" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_index_icon.xml" value="0.15925925925925927" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_marquee.xml" value="0.20555555555555555" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_menu_cast.xml" value="0.15925925925925927" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_menu_collect.xml" value="0.15925925925925927" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_menu_download.xml" value="0.15925925925925927" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_menu_history.xml" value="0.15925925925925927" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_menu_search.xml" value="0.15925925925925927" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_pcplay.xml" value="0.26979166666666665" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_tabbar_find_h.xml" value="0.15925925925925927" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_tabbar_find_n.xml" value="0.15925925925925927" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_tabbar_home_h.xml" value="0.26979166666666665" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_tabbar_home_n.xml" value="0.265625" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_tabbar_live_h.xml" value="0.15925925925925927" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_tabbar_live_n.xml" value="0.15925925925925927" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_tabbar_mine_h.xml" value="0.15925925925925927" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_tabbar_mine_n.xml" value="0.15925925925925927" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_tabbar_new_h.xml" value="0.15925925925925927" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_tabbar_new_n.xml" value="0.15925925925925927" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_thirdplay.xml" value="0.26979166666666665" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_toolbar_back_white.xml" value="0.26979166666666665" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_video_title.xml" value="0.26979166666666665" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/ic_web_icon.xml" value="0.20092592592592592" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/rbtn_main_home_selector.xml" value="0.265625" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/rbtn_main_live_selector.xml" value="0.15925925925925927" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/rbtn_main_magnet_selector.xml" value="0.15925925925925927" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/rbtn_main_me_selector.xml" value="0.15925925925925927" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/rbtn_main_newest_selector.xml" value="0.15925925925925927" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/selector_home_bottom_text.xml" value="0.26979166666666665" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/shape_bg_dialog_line.xml" value="0.14583333333333334" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/shape_bg_dialog_parse.xml" value="0.26979166666666665" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/shape_gray_to_trans.xml" value="0.20555555555555555" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/splash.xml" value="0.20555555555555555" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/switch_open.xml" value="0.26979166666666665" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/drawable/view_dotted_line.xml" value="0.20092592592592592" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/layout/activity_home.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/layout/activity_ksyplayer.xml" value="0.4246861924686193" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/layout/fragment_category.xml" value="0.25377800937988537" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/layout/fragment_index.xml" value="0.1" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/layout/fragment_live_frame.xml" value="0.25377800937988537" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/layout/fragment_me.xml" value="0.25377800937988537" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/layout/fragment_newest_frame.xml" value="0.25377800937988537" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/layout/fragment_resource_frame.xml" value="0.25377800937988537" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/layout/item_episode_player.xml" value="0.24947916666666667" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/layout/item_index_list_banner.xml" value="0.5380906460945034" />
+        <entry key="..\:/AS/work/WhaleTV1102/app/src/main/res/layout/item_video_list.xml" value="0.5171455050973123" />
+      </map>
+    </option>
+  </component>
+  <component name="EntryPointsManager">
+    <list size="1">
+      <item index="0" class="java.lang.String" itemvalue="butterknife.OnClick" />
+    </list>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_11" default="true" project-jdk-name="Android Studio default JDK" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+</project>

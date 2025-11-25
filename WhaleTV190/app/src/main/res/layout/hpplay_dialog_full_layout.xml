@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:background="@drawable/hpplay_custom_dialog_bg" android:layout_width="match_parent" android:layout_height="match_parent">
+    <TextView android:textSize="@dimen/activity_title_size_16sp" android:textColor="@android:color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/activity_vertical_margin_20dp" android:text="@string/happly_title" android:layout_centerHorizontal="true"/>
+    <TextView android:textSize="@dimen/activity_title_size_14sp" android:textColor="@android:color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/activity_vertical_margin" android:layout_marginTop="@dimen/layout_title_height_15dp" android:layout_marginRight="@dimen/activity_vertical_margin" android:text="@string/hpplay_version_tx" android:layout_centerInParent="true"/>
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="@dimen/layout_title_height_46dp" android:layout_alignParentBottom="true">
+        <View android:background="#979797" android:layout_width="match_parent" android:layout_height="@dimen/layout_title_height_1dp"/>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+            <TextView android:textSize="@dimen/activity_title_size_16sp" android:textColor="#0076ff" android:gravity="center" android:id="@+id/hpplay_dialog_bt_tx" android:layout_width="0dp" android:layout_height="match_parent" android:text="@string/hpplay_button_cal" android:layout_weight="1"/>
+            <LinearLayout android:orientation="horizontal" android:id="@+id/hpplay_install_layuot" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+                <View android:background="#979797" android:layout_width="@dimen/layout_title_height_1dp" android:layout_height="match_parent"/>
+                <TextView android:textSize="@dimen/activity_title_size_16sp" android:textColor="#0076ff" android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/hpplay_install_apk"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

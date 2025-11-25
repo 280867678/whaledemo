@@ -1,0 +1,42 @@
+{
+  "latestVersionName": "1.10.3",
+  "latestVersionCode": "249",
+  "forceUpdate": false,
+  "downloadUrl": "https://appbrowse.lanzoui.com/b0u8ixpe",
+  "shareUrl": "https://appbrowse.lanzoui.com/b0u8ixpe",
+  "ossUrl":"http://note.youdao.com/yws/api/personal/file/WEBc3860fd92a28a895eec3664a625ef401?method=download&inline=true&shareKey=020e18868c36bf119b82e7067d3335bf",
+  "ossMd5":"654b63b1dc6de8fd42dc4ea93e9a2669",
+  "changelog": "- 规则更新可立即生效无需重启\n- 搜索结果页可查看各个站源主页\n- 搜索结果页添加历史收藏页入口\n\nPs.在线升级失败的请使用网盘下载",
+  "confJsonGetSuccess": true,
+  "nFlag":0,
+  "nType":"wok",
+  "nContent":"312",
+  "bWords":["大胸","嫂子","妈妈","姨母","儿媳","外出"],
+  "isGoWebPlay":false,
+
+  "ad_type": 0,
+  "data_type": 0,
+  "data_pic": "",
+  "data_url": "",
+  "banner_url": "",
+  "banner_pic": "",
+  "mianze": "本APP提供的所有内容均为实时请求自各第三方聚合网站，无后台不存储任何资源，仅作个人技术学习使用，使用前请知悉。\n\n点击左上角网站名可切换网站源！",
+
+  "needUpdateWebsourceApkVersion": 0,
+  "bweb":false,
+  "marqueeTxt":"本地X5播放器内核已不能适配Android13版本",
+  "marqueeUrl":"https://docs.qq.com/doc/DUG93YXNaTmdKdlNm",
+  "noAdInterval30s":true,
+  "interADNoControl":false,
+
+  "ruleRankVersion":"20220717$246",
+  "ruleIndexVersion": 20230129,
+  "ruleCategoryVersion": 20230129,
+  "ruleSeasonVersion": 20230129,
+  "ruleDownloadVersion": 20220524,
+  "ruleLiveVersion": 20210916,
+
+  "hostIndex": "https://www.pianmas.com",
+  "noticeUrl": "https://docs.qq.com/doc/DUGZ2bFZCZm5TV1dr",
+  "titaUrl": ""
+}

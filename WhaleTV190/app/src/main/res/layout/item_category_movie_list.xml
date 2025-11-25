@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:descendantFocusability="blocksDescendants" android:layout_width="wrap_content" android:layout_height="wrap_content">
+    <LinearLayout android:orientation="vertical" android:id="@+id/llyt_root" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <android.support.v7.widget.RecyclerView android:id="@+id/rv_type" android:paddingTop="5dp" android:paddingBottom="3dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <android.support.v7.widget.RecyclerView android:id="@+id/rv_area" android:paddingTop="3dp" android:paddingBottom="3dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <android.support.v7.widget.RecyclerView android:id="@+id/rv_year" android:paddingTop="3dp" android:paddingBottom="3dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@+id/llyt_more" android:paddingRight="15dp" android:layout_width="match_parent" android:layout_height="30dp">
+            <TextView android:textSize="13sp" android:textColor="@color/colorPrimaryDark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="更多分类"/>
+            <ImageView android:id="@+id/iv_more" android:background="@drawable/ic_more_down" android:layout_width="18dp" android:layout_height="20dp"/>
+        </LinearLayout>
+        <View android:background="@color/line_color" android:layout_width="match_parent" android:layout_height="10dp" android:layout_marginTop="5dp" android:layout_marginBottom="5dp"/>
+    </LinearLayout>
+</LinearLayout>

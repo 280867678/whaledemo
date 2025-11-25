@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="..\:/AS/work/WhaleTVRecyerViewAnalyrule/app/src/main/res/drawable/bg_marquee.xml" value="0.26979166666666665" />
+        <entry key="..\:/AS/work/WhaleTVRecyerViewAnalyrule/app/src/main/res/drawable/gradual_color_bg.xml" value="0.26296296296296295" />
+        <entry key="..\:/AS/work/WhaleTVRecyerViewAnalyrule/app/src/main/res/drawable/ic_home_mark_2.xml" value="0.26979166666666665" />
+        <entry key="..\:/AS/work/WhaleTVRecyerViewAnalyrule/app/src/main/res/drawable/ic_home_mark_4.xml" value="0.26979166666666665" />
+        <entry key="..\:/AS/work/WhaleTVRecyerViewAnalyrule/app/src/main/res/drawable/ic_home_mark_7.xml" value="0.26979166666666665" />
+        <entry key="..\:/AS/work/WhaleTVRecyerViewAnalyrule/app/src/main/res/drawable/ic_home_mark_8.xml" value="0.26979166666666665" />
+        <entry key="..\:/AS/work/WhaleTVRecyerViewAnalyrule/app/src/main/res/drawable/ic_marquee.xml" value="0.26979166666666665" />
+        <entry key="..\:/AS/work/WhaleTVRecyerViewAnalyrule/app/src/main/res/drawable/shape_gray_to_trans.xml" value="0.26979166666666665" />
+        <entry key="..\:/AS/work/WhaleTVRecyerViewAnalyrule/app/src/main/res/layout/activity_ban.xml" value="0.264" />
+        <entry key="..\:/AS/work/WhaleTVRecyerViewAnalyrule/app/src/main/res/layout/activity_ban_module.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/WhaleTVRecyerViewAnalyrule/app/src/main/res/layout/activity_banner.xml" value="0.264" />
+        <entry key="..\:/AS/work/WhaleTVRecyerViewAnalyrule/app/src/main/res/layout/activity_main.xml" value="0.264" />
+        <entry key="..\:/AS/work/WhaleTVRecyerViewAnalyrule/app/src/main/res/layout/activity_recycle.xml" value="0.176" />
+        <entry key="..\:/AS/work/WhaleTVRecyerViewAnalyrule/app/src/main/res/layout/activity_whale_tvbanner.xml" value="0.264" />
+        <entry key="..\:/AS/work/WhaleTVRecyerViewAnalyrule/app/src/main/res/layout/banner_title_image.xml" value="0.1" />
+        <entry key="..\:/AS/work/WhaleTVRecyerViewAnalyrule/app/src/main/res/layout/item_banner_img.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/WhaleTVRecyerViewAnalyrule/app/src/main/res/layout/item_banner_img_s.xml" value="0.24947916666666667" />
+        <entry key="..\:/AS/work/WhaleTVRecyerViewAnalyrule/app/src/main/res/layout/item_index_list.xml" value="0.264" />
+        <entry key="..\:/AS/work/WhaleTVRecyerViewAnalyrule/app/src/main/res/layout/item_index_list_banner.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/WhaleTVRecyerViewAnalyrule/app/src/main/res/layout/item_index_list_banner_s.xml" value="0.1" />
+        <entry key="..\:/AS/work/WhaleTVRecyerViewAnalyrule/app/src/main/res/layout/item_index_list_marquee.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/WhaleTVRecyerViewAnalyrule/app/src/main/res/layout/item_video_list_s.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/WhaleTVRecyerViewAnalyrule/banner/src/main/res/drawable/shape_gray_to_trans.xml" value="0.26979166666666665" />
+      </map>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_11" default="true" project-jdk-name="Android Studio default JDK" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+</project>

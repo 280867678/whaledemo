@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:background="@color/bg_half_player" android:layout_width="match_parent" android:layout_height="match_parent">
+    <android.support.v7.widget.Toolbar android:id="@+id/toolbar" android:background="?attr/colorPrimary" android:visibility="visible" android:layout_width="match_parent" android:layout_height="48dp" android:weightSum="1"/>
+    <RelativeLayout android:id="@+id/vod_content" android:background="@color/black" android:layout_width="match_parent" android:layout_height="225dp" android:layout_below="@+id/toolbar">
+        <me.tvspark.utils.wrapper.MyJzvdStd android:gravity="center" android:id="@+id/video" android:layout_width="match_parent" android:layout_height="225dp"/>
+    </RelativeLayout>
+    <FrameLayout android:id="@+id/flyt_banner" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="0.1dp" android:layout_alignParentBottom="true"/>
+    <TextView android:textSize="11sp" android:textColor="@color/gray" android:ellipsize="end" android:gravity="center_horizontal" android:id="@+id/tv_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:layout_marginBottom="5dp" android:text="@string/play_notice" android:singleLine="true" android:layout_above="@+id/flyt_banner" android:layout_centerHorizontal="true" android:lineSpacingMultiplier="1.1"/>
+    <android.support.v4.widget.NestedScrollView android:id="@+id/scroll" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@+id/tv_info" android:layout_below="@+id/vod_content">
+        <LinearLayout android:orientation="vertical" android:id="@+id/llyt_operate" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="18sp" android:textColor="@color/white" android:id="@+id/tv_title" android:paddingLeft="10dp" android:paddingRight="10dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="详情" android:drawableLeft="@drawable/ic_video_title" android:drawablePadding="8dp"/>
+            <RelativeLayout android:id="@+id/rlyt_operate" android:paddingLeft="5dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp">
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@+id/llyt_parse" android:paddingLeft="10dp" android:paddingRight="10dp" android:layout_width="wrap_content" android:layout_height="30dp" android:layout_centerVertical="true">
+                    <ImageView android:layout_width="13dp" android:layout_height="13dp" app:srcCompat="@drawable/ic_copy"/>
+                    <TextView android:textSize="11sp" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6dp" android:text="播放链接"/>
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@+id/llyt_airplay" android:paddingLeft="8dp" android:paddingRight="10dp" android:layout_width="wrap_content" android:layout_height="30dp" android:layout_toRightOf="@+id/llyt_parse" android:layout_centerVertical="true">
+                    <ImageView android:layout_width="13dp" android:layout_height="13dp" app:srcCompat="@drawable/ic_airplay"/>
+                    <TextView android:textSize="11sp" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6dp" android:text="投屏播放"/>
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@+id/llyt_pcplay" android:paddingLeft="8dp" android:paddingRight="8dp" android:layout_width="wrap_content" android:layout_height="30dp" android:layout_toRightOf="@+id/llyt_airplay" android:layout_centerVertical="true">
+                    <ImageView android:layout_width="13dp" android:layout_height="13dp" app:srcCompat="@drawable/ic_pcplay"/>
+                    <TextView android:textSize="11sp" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6dp" android:text="电脑播放"/>
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@+id/llyt_third_player" android:paddingLeft="8dp" android:layout_width="wrap_content" android:layout_height="30dp" android:layout_toRightOf="@+id/llyt_pcplay" android:layout_centerVertical="true">
+                    <ImageView android:layout_width="13dp" android:layout_height="13dp" app:srcCompat="@drawable/ic_thirdplay"/>
+                    <TextView android:textSize="11sp" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6dp" android:text="三方播放"/>
+                </LinearLayout>
+            </RelativeLayout>
+            <android.support.v7.widget.RecyclerView android:id="@+id/rv_episode" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </android.support.v4.widget.NestedScrollView>
+</RelativeLayout>

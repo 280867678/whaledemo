@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="match_parent">
+    <View android:id="@+id/hpplay_cusre_view_back" android:layout_width="match_parent" android:layout_height="match_parent"/>
+    <LinearLayout android:orientation="vertical" android:id="@+id/hpplay_cusre_view" android:background="@drawable/hpplay_cusre_dialog_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/layout_title_height_36dp">
+            <TextView android:textSize="@dimen/activity_title_size_14sp" android:textColor="@android:color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/downing_happly_tv" android:layout_centerInParent="true"/>
+            <RelativeLayout android:id="@+id/hpplay_cusre_cal" android:layout_width="@dimen/layout_title_height_36dp" android:layout_height="match_parent" android:layout_alignParentRight="true">
+                <ImageView android:layout_width="@dimen/activity_vertical_margin_20dp" android:layout_height="@dimen/activity_vertical_margin_20dp" android:src="@drawable/hpplay_window_close_button" android:layout_centerInParent="true"/>
+            </RelativeLayout>
+            <View android:background="#cdced2" android:layout_width="match_parent" android:layout_height="@dimen/activity_horizontal_margin_0_5dp" android:layout_alignParentBottom="true"/>
+        </RelativeLayout>
+        <ScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/activity_vertical_margin_20dp">
+                <ImageView android:layout_gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="@dimen/layout_title_height_965dp" android:layout_marginBottom="@dimen/activity_vertical_margin_20dp" android:src="@drawable/hplpya_cusre_right"/>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</RelativeLayout>

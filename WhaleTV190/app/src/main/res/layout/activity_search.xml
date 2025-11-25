@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:background="@color/background" android:layout_width="match_parent" android:layout_height="match_parent">
+    <android.support.design.widget.AppBarLayout android:theme="@style/AppTheme.AppBarOverlay" android:id="@+id/app_bar" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <android.support.v7.widget.Toolbar android:id="@+id/toolbar" android:background="?attr/colorPrimary" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" android:weightSum="1" app:contentInsetEnd="0dp" app:contentInsetStart="0dp" app:popupTheme="@style/AppTheme.PopupOverlay">
+                <RelativeLayout android:paddingRight="20dp" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/llyt_channel" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_alignParentRight="true">
+                        <TextView android:textSize="8sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="当前App"/>
+                        <TextView android:textSize="8sp" android:textColor="@color/white" android:id="@+id/tv_channel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="线路2"/>
+                    </LinearLayout>
+                    <EditText android:theme="@style/MyEditText" android:textSize="16sp" android:textColor="@color/white" android:textColorHint="@color/white" android:id="@+id/et_search" android:background="@null" android:paddingLeft="5dp" android:paddingRight="17dp" android:layout_width="match_parent" android:layout_height="40dp" android:layout_marginRight="75dp" android:hint="点此输入搜索内容..." android:singleLine="true" android:layout_centerVertical="true" android:imeOptions="actionSearch"/>
+                    <ImageView android:id="@+id/iv_search" android:padding="6dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8dp" android:layout_toLeftOf="@+id/llyt_channel" android:layout_centerVertical="true" app:srcCompat="@drawable/ic_search_white"/>
+                    <View android:background="@color/white" android:layout_width="match_parent" android:layout_height="0.2dp" android:layout_marginRight="70dp" android:layout_below="@+id/et_search"/>
+                </RelativeLayout>
+            </android.support.v7.widget.Toolbar>
+        </FrameLayout>
+        <android.support.design.widget.TabLayout android:id="@+id/tablayout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="40dp" app:tabGravity="0" app:tabIndicatorColor="#ffffff" app:tabMode="0" app:tabSelectedTextColor="#ffffff"/>
+    </android.support.design.widget.AppBarLayout>
+    <android.support.v4.view.ViewPager android:id="@+id/viewpager" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@+id/app_bar"/>
+    <FrameLayout android:id="@+id/flyt_history" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@+id/app_bar"/>
+</RelativeLayout>

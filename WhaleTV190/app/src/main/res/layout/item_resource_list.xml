@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="130dp">
+        <ImageView android:id="@+id/iv_pic" android:background="@drawable/bg_poster_frame" android:padding="1.2dp" android:layout_width="82dp" android:layout_height="110dp" android:layout_marginLeft="10dp" android:layout_marginTop="10dp" android:layout_marginBottom="10dp" android:src="@mipmap/bg_place_holder_vertical" android:scaleType="centerCrop"/>
+        <RelativeLayout android:paddingLeft="13dp" android:paddingRight="10dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="10dp" android:layout_marginBottom="10dp" android:layout_toRightOf="@+id/iv_pic" android:layout_toEndOf="@+id/iv_pic">
+            <TextView android:textSize="15sp" android:textColor="@color/text_black" android:ellipsize="end" android:id="@+id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="记得记得记得加记得记得记得加阿发看到发哈克啥地方卡萨丁浩丰科技啊是大富科技哈上括号阿发看到发哈克啥地方卡萨丁浩丰科技啊是大富科技哈上括号" android:maxLines="1" android:lineSpacingMultiplier="1.2"/>
+            <TextView android:textSize="10sp" android:textColor="@color/color_bd_bd_bd" android:ellipsize="end" android:id="@+id/tv_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15dp" android:text="记得记得记记得记得记得加记得记得记得加阿发看到发哈克啥地方卡萨丁浩丰科技啊是大富科技哈上括号阿发看到发哈克啥地方卡萨丁浩丰科技啊是大富科技哈上括号得加记得记得记得加阿发看到发哈克啥地方卡萨丁浩丰科技啊是大富科技哈上括号阿发看到发哈克啥地方卡萨丁浩丰科技啊是大富科技哈上括号" android:maxLines="3" android:layout_below="@+id/tv_title" android:lineSpacingMultiplier="1.4"/>
+            <ImageView android:id="@+id/iv_icon_date" android:layout_width="10dp" android:layout_height="10dp" android:layout_marginBottom="1.5dp" android:layout_alignParentBottom="true" app:srcCompat="@drawable/ic_publish_date"/>
+            <TextView android:textSize="10sp" android:textColor="@color/text_gray" android:ellipsize="end" android:id="@+id/tv_tag" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5dp" android:text="标签" android:maxLines="1" android:layout_toRightOf="@+id/iv_icon_date" android:layout_alignParentBottom="true"/>
+        </RelativeLayout>
+    </RelativeLayout>
+    <View android:background="@color/line_color" android:layout_width="match_parent" android:layout_height="0.8dp"/>
+</LinearLayout>

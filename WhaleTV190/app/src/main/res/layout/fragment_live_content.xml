@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:background="@color/background" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:orientation="horizontal" android:id="@+id/llyt_all" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <android.support.v7.widget.RecyclerView android:id="@+id/rv_channel" android:background="#fdfdfd" android:scrollbars="none" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="0.4"/>
+        <View android:background="@color/line_color" android:layout_width="0.8dp" android:layout_height="match_parent"/>
+        <RelativeLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+            <android.support.v7.widget.RecyclerView android:id="@+id/rv_episode" android:visibility="gone" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent"/>
+            <ProgressBar android:id="@+id/pb_right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true"/>
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@+id/llyt_right_retry" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                <ImageView android:layout_width="110dp" android:layout_height="110dp" android:src="@drawable/bg_load_empty"/>
+                <TextView android:textSize="13sp" android:textColor="@color/gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="请求失败，点我重试"/>
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+    <ProgressBar android:id="@+id/pb_all" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true"/>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@+id/llyt_all_retry" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <ImageView android:layout_width="110dp" android:layout_height="110dp" android:src="@drawable/bg_load_empty"/>
+        <TextView android:textSize="13sp" android:textColor="@color/gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="请求失败，点我重试"/>
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_collected_no" android:id="@+id/action_collect" android:orderInCategory="100" android:title="收藏" app:showAsAction="always"/>
+    <item android:icon="@drawable/ic_report_white" android:id="@+id/action_report" android:orderInCategory="100" android:title="请求模式切换" app:showAsAction="always"/>
+</menu>
